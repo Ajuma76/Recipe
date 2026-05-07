@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Recipe</string>
+    <string name="spoonacular_api_key">f432ac659fc140acb0d72306042fd540</string>
+</resources>
